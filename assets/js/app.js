@@ -68,7 +68,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     ÂM NHẠC NỀN: THỜI THANH NIÊN SÔI NỔI (BẢN TIẾNG NGA GỐC)
+     ÂM NHẠC NỀN: ĐƯỜNG ĐẾN VINH QUANG (BỨC TƯỜNG)
   ------------------------------------------------------------------------ */
   function updateMusicUI(playing) {
     isMusicPlaying = playing;
@@ -129,7 +129,7 @@
       } else {
         startMusic().then((ok) => {
           if (ok) {
-            showToast('Đang phát: Thời thanh niên sôi nổi (Bản tiếng Nga)');
+            showToast('Đang phát: Đường đến Vinh Quang — Bức Tường');
           } else {
             showToast('Chạm lại nút Nhạc nền để phát âm thanh');
           }
