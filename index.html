@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Món Quà Tri Ân Gửi Tặng Anh Tuấn Anh — 6 Trang Lộc Nghệ Thuật</title>
+  <meta name="description" content="Món quà gửi tặng đến Anh Tuấn Anh - Chúc Anh Tuấn Anh sức khoẻ và thành công _ Ngân Đỗ _ 0902.65.2225">
+  <meta property="og:title" content="Món Quà Tri Ân Gửi Tặng Anh Tuấn Anh">
+  <meta property="og:description" content="Món quà gửi tặng đến Anh Tuấn Anh - Chúc Anh Tuấn Anh sức khoẻ và thành công _ Ngân Đỗ _ 0902.65.2225">
+  <meta property="og:image" content="assets/images/avatar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Âm nhạc nền: Thời thanh niên sôi nổi (Bản tiếng Nga gốc — Песня о тревожной молодости) -->
+  <audio id="bgMusic" preload="auto" loop>
+    <source src="assets/audio/thoi-thanh-nien-soi-noi-russian.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- THIỆP MỞ ĐẦU (WELCOME OVERLAY) -->
+  <div id="welcomeOverlay" class="welcome-overlay" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+    <div class="welcome-backdrop"></div>
+    <div class="welcome-frame">
+      <span class="corner-mark tl" aria-hidden="true"></span>
+      <span class="corner-mark tr" aria-hidden="true"></span>
+      <span class="corner-mark bl" aria-hidden="true"></span>
+      <span class="corner-mark br" aria-hidden="true"></span>
+
+      <div class="welcome-inner">
+        <p class="eyebrow welcome-eyebrow">Ấn Phẩm Quà Tặng Đặc Biệt · 6 Trang Lộc</p>
+
+        <div class="welcome-medallion">
+          <img src="assets/images/avatar.jpg" alt="Chân dung Anh Tuấn Anh" class="welcome-avatar">
+          <span class="welcome-ring" aria-hidden="true"></span>
+        </div>
+
+        <h1 id="welcomeTitle" class="welcome-title">Thân Tặng Anh Tuấn Anh</h1>
+        <p class="welcome-subtitle">Zet Huynh · Huynh Anh</p>
+
+        <div class="gold-divider" aria-hidden="true">
+          <span class="gold-diamond"></span>
+        </div>
+
+        <p class="welcome-lead">
+          Một không gian kỷ niệm tinh tế được dệt từ những khoảnh khắc rạng rỡ nhất của anh,
+          hòa cùng giai điệu bất hủ <em>“Thời thanh niên sôi nổi”</em> (bản tiếng Nga gốc).
+        </p>
+
+        <div class="welcome-song-pill" aria-label="Nhạc nền ca khúc Thời thanh niên sôi nổi bản tiếng Nga">
+          <span class="song-note" aria-hidden="true">♫</span>
+          <span>Песня о тревожной молодости · Thời thanh niên sôi nổi</span>
+        </div>
+
+        <button id="openGiftBtn" class="btn-gold-cta welcome-cta" type="button">
+          <span class="btn-shimmer" aria-hidden="true"></span>
+          <span class="btn-label">Chạm Để Mở Món Quà</span>
+          <span class="btn-arrow" aria-hidden="true">→</span>
+        </button>
+
+        <p class="welcome-sender">Trân trọng gửi tặng từ <strong>Ngân Đỗ</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- THANH ĐIỀU HƯỚNG & TRỢ NĂNG ĐẦU TRANG -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-container">
+      <div class="brand-block">
+        <span class="brand-crest" aria-hidden="true">✦</span>
+        <div class="brand-text">
+          <span class="brand-eyebrow">Quà Tặng Tri Ân</span>
+          <span class="brand-name">Anh Tuấn Anh</span>
+        </div>
+      </div>
+
+      <!-- Thanh chọn nhanh 6 Trang Lộc -->
+      <nav class="loc-nav" aria-label="Điều hướng 6 Trang Lộc">
+        <button class="loc-tab is-active" data-page="1" type="button" aria-current="page">
+          <span class="loc-num">01</span>
+          <span class="loc-label">Chào Đón</span>
+        </button>
+        <button class="loc-tab" data-page="2" type="button">
+          <span class="loc-num">02</span>
+          <span class="loc-label">Dấu Ấn</span>
+        </button>
+        <button class="loc-tab" data-page="3" type="button">
+          <span class="loc-num">03</span>
+          <span class="loc-label">Nhiệt Huyết</span>
+        </button>
+        <button class="loc-tab" data-page="4" type="button">
+          <span class="loc-num">04</span>
+          <span class="loc-label">Khoảnh Khắc</span>
+        </button>
+        <button class="loc-tab" data-page="5" type="button">
+          <span class="loc-num">05</span>
+          <span class="loc-label">Tri Ân</span>
+        </button>
+        <button class="loc-tab" data-page="6" type="button">
+          <span class="loc-num">06</span>
+          <span class="loc-label">Kết Nối</span>
+        </button>
+      </nav>
+
+      <!-- Công cụ trợ năng: Cỡ chữ A-/A+ & Nhạc nền -->
+      <div class="utility-bar">
+        <div class="font-controls" role="group" aria-label="Điều chỉnh cỡ chữ">
+          <button id="fontDecreaseBtn" class="util-btn" type="button" title="Giảm cỡ chữ" aria-label="Giảm cỡ chữ">A-</button>
+          <button id="fontResetBtn" class="util-btn util-btn-mid" type="button" title="Cỡ chữ chuẩn" aria-label="Đặt lại cỡ chữ chuẩn">Aa</button>
+          <button id="fontIncreaseBtn" class="util-btn" type="button" title="Tăng cỡ chữ" aria-label="Tăng cỡ chữ">A+</button>
+        </div>
+
+        <button id="musicToggleBtn" class="music-pill" type="button" aria-pressed="false" aria-label="Bật hoặc tắt nhạc nền">
+          <span class="eq-bars" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+          </span>
+          <span class="music-text" id="musicStatusText">Nhạc Nga</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Thanh tiến độ 6 Trang Lộc ánh vàng kim -->
+    <div class="progress-rail" aria-hidden="true">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+  </header>
+
+  <!-- KHÔNG GIAN TRÌNH DIỄN 6 TRANG LỘC CHUYỂN TRANG 4D -->
+  <main class="stage-viewport" id="stageViewport" aria-live="polite">
+
+    <!-- ===================================================================
+         TRANG 1 — CHÀO ĐÓN & CHÂN DUNG TỎA SÁNG (Cân bằng đối xứng + 1/3)
+    ==================================================================== -->
+    <section class="loc-page is-active" id="page-1" data-page="1" aria-labelledby="p1-heading">
+      <div class="editorial-container">
+        <div class="p1-symmetry">
+          <div class="p1-header-block">
+            <p class="eyebrow">Trang Lộc 01 / 06 · Chào Đón &amp; Chân Dung Tỏa Sáng</p>
+            <h1 id="p1-heading" class="display-title">
+              Gửi Anh Tuấn Anh —<br>
+              <span class="title-accent">Ngọn Lửa Thanh Xuân &amp; Bản Lĩnh</span>
+            </h1>
+            <p class="p1-alias">
+              <strong>Zet Huynh</strong> · <span>Huynh Anh</span> · Từ phố núi Buôn Ma Thuột đến nhịp sống Thành phố Hồ Chí Minh
+            </p>
+          </div>
+
+          <!-- Khung ảnh bìa & chân dung đặt theo Tỷ lệ vàng và Quy tắc 1/3 -->
+          <div class="p1-hero-showcase">
+            <div class="hero-cover-wrap">
+              <img src="assets/images/cover.jpg" alt="Khoảnh khắc cội nguồn gia đình của Anh Tuấn Anh" class="hero-cover-img">
+              <div class="hero-cover-veil" aria-hidden="true"></div>
+              <div class="thirds-grid-overlay" aria-hidden="true"></div>
+              <span class="hero-cover-caption">Cội nguồn yêu thương — Nền tảng của bản lĩnh</span>
+            </div>
+
+            <div class="hero-portrait-card">
+              <div class="portrait-gold-frame">
+                <img src="assets/images/avatar.jpg" alt="Chân dung rạng rỡ của Anh Tuấn Anh" class="hero-avatar-img">
+                <span class="corner-mark tl" aria-hidden="true"></span>
+                <span class="corner-mark br" aria-hidden="true"></span>
+              </div>
+              <div class="portrait-meta">
+                <span class="meta-badge">Ba ❤ Mẹ &amp; HyPy</span>
+                <span class="meta-dot" aria-hidden="true">•</span>
+                <span class="meta-role">Người Sáng Tạo Nội Dung Số</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Lời mở đầu ấm áp, trang trọng -->
+          <div class="p1-intro-box">
+            <blockquote class="pull-quote pull-quote-center">
+              “Có những con người mà chỉ cần nhìn nụ cười của họ, ta đã cảm nhận được sự chân thành,
+              nhiệt huyết tuổi trẻ và hơi ấm bình yên của một điểm tựa vững vàng.”
+            </blockquote>
+            <p class="body-text body-center">
+              Chào đón <strong>Anh Tuấn Anh</strong> bước vào cuốn nhật ký nghệ thuật gồm <strong>6 Trang Lộc</strong>
+              được thiết kế riêng để trân quý hành trình sống tích cực, tình yêu gia đình vẹn tròn
+              và nguồn năng lượng truyền cảm hứng mà anh luôn lan tỏa mỗi ngày.
+            </p>
+            <div class="p1-actions">
+              <button class="btn-gold-cta next-page-trigger" type="button" data-goto="2">
+                <span>Khám Phá Hành Trình</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         TRANG 2 — DẤU ẤN & HÀNH TRÌNH TRƯỞNG THÀNH (Bất đối xứng: Ảnh Trái 38.2% - Chữ Phải 61.8%)
+    ==================================================================== -->
+    <section class="loc-page" id="page-2" data-page="2" aria-labelledby="p2-heading">
+      <div class="editorial-container">
+        <div class="grid-12 golden-split-left-media">
+          <!-- Cột Trái (5 cột ~ 38.2%): Ảnh chân dung tỷ lệ vàng 1 : 1.618 -->
+          <div class="col-media">
+            <figure class="editorial-figure ratio-golden-portrait">
+              <img src="assets/images/moment-01.jpg" alt="Dấu ấn 10 năm bên nhau 05.2016 - 05.2026 của Anh Tuấn Anh và gia đình" class="focal-upper-third">
+              <span class="corner-mark tl" aria-hidden="true"></span>
+              <span class="corner-mark br" aria-hidden="true"></span>
+              <figcaption class="figure-caption">
+                <strong>05.2016 &amp; 05.2026</strong> — Dấu son 10 năm vẹn tròn yêu thương bên tổ ấm nhỏ.
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Cột Phải (7 cột ~ 61.8%): Nội dung dấu ấn -->
+          <div class="col-content">
+            <p class="eyebrow">Trang Lộc 02 / 06 · Dấu Ấn &amp; Hành Trình Trưởng Thành</p>
+            <h2 id="p2-heading" class="section-title">
+              Từ Phố Núi Ban Mê<br>Đến Bản Lĩnh Người Đàn Ông Gia Đình
+            </h2>
+
+            <blockquote class="pull-quote">
+              “Trưởng thành không chỉ là những cột mốc ta đi qua, mà là cách ta giữ trọn chữ Tín với bạn bè,
+              chữ Tâm với công việc và trọn vẹn yêu thương cho tổ ấm mang tên Ba ❤ Mẹ &amp; HyPy.”
+            </blockquote>
+
+            <p class="body-text">
+              Mang trong mình khí chất phóng khoáng, thật thà của người con <strong>Buôn Ma Thuột</strong>,
+              từ mái trường <strong>Đại học Văn Lang</strong> (khóa tốt nghiệp năm 2009) đến nhịp sống năng động
+              tại <strong>Thành phố Hồ Chí Minh</strong>, <strong>Anh Tuấn Anh</strong> luôn bền bỉ tạo dựng cho mình
+              một vị thế chín chắn, đáng tin cậy và tràn đầy năng lượng thiện lành.
+            </p>
+
+            <div class="milestone-list">
+              <article class="milestone-item">
+                <span class="milestone-index">I</span>
+                <div>
+                  <h3 class="milestone-title">Cội Nguồn &amp; Tri Thức Vững Vàng</h3>
+                  <p class="milestone-desc">
+                    Lớn lên từ miền đất đỏ Tây Nguyên kiên cường, rèn giũa tư duy hiện đại tại Đại học Văn Lang
+                    và luôn nâng niu tình cảm gắn bó với đại gia đình.
+                  </p>
+                </div>
+              </article>
+
+              <article class="milestone-item">
+                <span class="milestone-index">II</span>
+                <div>
+                  <h3 class="milestone-title">Bản Lĩnh Trong Thời Đại Số</h3>
+                  <p class="milestone-desc">
+                    Với vai trò <strong>Người sáng tạo nội dung số</strong>, anh luôn đón đầu xu hướng công nghệ mới mẻ,
+                    linh hoạt biến hóa ý tưởng và lan tỏa những góc nhìn gần gũi, tích cực đến cộng đồng.
+                  </p>
+                </div>
+              </article>
+
+              <article class="milestone-item">
+                <span class="milestone-index">III</span>
+                <div>
+                  <h3 class="milestone-title">Dấu Son Thập Kỷ Yêu Thương (2016 – 2026)</h3>
+                  <p class="milestone-desc">
+                    Mười năm đồng hành bên bạn đời và hai thiên thần nhỏ Hy – Py là minh chứng đẹp nhất cho
+                    một người chồng chu đáo, một người cha luôn là bầu trời bình yên của các con.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         TRANG 3 — NHIỆT HUYẾT & NGUỒN NĂNG LƯỢNG SỐNG (Bất đối xứng: Chữ Trái 61.8% - Ảnh Phải 38.2%)
+    ==================================================================== -->
+    <section class="loc-page" id="page-3" data-page="3" aria-labelledby="p3-heading">
+      <div class="editorial-container">
+        <div class="grid-12 golden-split-right-media">
+          <!-- Cột Trái (7 cột ~ 61.8%): Năng lượng sống & Nhiệt huyết -->
+          <div class="col-content">
+            <p class="eyebrow">Trang Lộc 03 / 06 · Nhiệt Huyết &amp; Nguồn Năng Lượng Sống</p>
+            <h2 id="p3-heading" class="section-title">
+              Sống Lạc Quan, Chân Thành<br>&amp; Không Ngừng Đổi Mới
+            </h2>
+
+            <blockquote class="pull-quote">
+              “Có thằng bạn lâu năm, thay vì đi nhậu thì mình đi ăn KFC với nhau” —
+              một câu nói giản dị nhưng gói trọn phong cách sống văn minh, khỏe khoắn và rất đỗi chân thành.
+            </blockquote>
+
+            <p class="body-text">
+              Điều khiến mọi người luôn quý mến <strong>Anh Tuấn Anh</strong> chính là tinh thần tươi trẻ đúng như
+              giai điệu <em>“Thời thanh niên sôi nổi”</em> đang ngân vang: không phô trương ồn ào, mà tỏa sáng bằng
+              nụ cười hào sảng, sự dí dỏm tinh tế và niềm vui khám phá điều mới mẻ mỗi ngày.
+            </p>
+
+            <div class="energy-cards">
+              <div class="energy-card">
+                <span class="energy-tag">Sáng Tạo Công Nghệ</span>
+                <h3 class="energy-title">Đón Đầu Xu Hướng AI &amp; Sáng Tạo Số</h3>
+                <p class="energy-desc">
+                  Thích thú trải nghiệm những làn sóng sáng tạo mới — từ thiết kế mô hình 3D AI hiện đại
+                  đến nghệ thuật kể chuyện gần gũi, mang lại niềm vui cho người xem.
+                </p>
+              </div>
+
+              <div class="energy-card">
+                <span class="energy-tag">Tình Bạn Tri Kỷ</span>
+                <h3 class="energy-title">Gắn Kết Lành Mạnh &amp; Tích Cực</h3>
+                <p class="energy-desc">
+                  Trân trọng những mối quan hệ bền chặt theo năm tháng bằng những buổi gặp gỡ vui vẻ,
+                  tỉnh táo và đầy ắp tiếng cười ấm áp.
+                </p>
+              </div>
+
+              <div class="energy-card">
+                <span class="energy-tag">Hạnh Phúc Thường Nhật</span>
+                <h3 class="energy-title">Ẩm Thực, Du Lịch &amp; Đồng Hành Cùng Con</h3>
+                <p class="energy-desc">
+                  Từ câu hỏi vui <em>“Tối nay các bạn ăn gì?”</em>, những chuyến đi biển Phan Thiết,
+                  về thăm Tượng đài Buôn Ma Thuột đến các buổi đưa con tập nhảy — tất cả đều trọn đầy yêu thương.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cột Phải (5 cột ~ 38.2%): Bộ đôi ảnh nhịp điệu bất đối xứng -->
+          <div class="col-media p3-media-stack">
+            <figure class="editorial-figure ratio-golden-landscape">
+              <img src="assets/images/moment-03.jpg" alt="Anh Tuấn Anh rạng rỡ bên người bạn lâu năm" class="focal-upper-third">
+              <span class="corner-mark tr" aria-hidden="true"></span>
+              <figcaption class="figure-caption">
+                Nụ cười rạng rỡ bên người bạn lâu năm — năng lượng tích cực, gần gũi.
+              </figcaption>
+            </figure>
+
+            <figure class="editorial-figure ratio-square-gold">
+              <img src="assets/images/moment-02.jpg" alt="Anh Tuấn Anh trải nghiệm sáng tạo công nghệ mô hình 3D AI" class="focal-center">
+              <span class="corner-mark bl" aria-hidden="true"></span>
+              <figcaption class="figure-caption">
+                Tinh thần luôn tươi mới &amp; bắt nhịp công nghệ sáng tạo thời đại số.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         TRANG 4 — NHỮNG KHOẢNH KHẮC ĐÁNG NHỚ (Bộ sưu tập 9 ảnh + Lightbox)
+    ==================================================================== -->
+    <section class="loc-page" id="page-4" data-page="4" aria-labelledby="p4-heading">
+      <div class="editorial-container">
+        <div class="p4-header-asymmetric">
+          <div class="p4-title-wrap">
+            <p class="eyebrow">Trang Lộc 04 / 06 · Phòng Trưng Bày Kỷ Niệm</p>
+            <h2 id="p4-heading" class="section-title">Những Khoảnh Khắc Rạng Rỡ Đáng Nhớ</h2>
+          </div>
+          <div class="p4-note-wrap">
+            <p class="body-text">
+              Tuyển chọn <strong>9 khung hình sắc nét và rạng rỡ nhất</strong> từ hành trình cuộc sống của
+              <strong>Anh Tuấn Anh</strong>. Chạm vào từng bức ảnh để thưởng lãm trọn vẹn ở kích thước lớn.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-card is-featured" data-index="0" tabindex="0" role="button" aria-label="Xem ảnh lớn: Dấu son 10 năm bên nhau 05.2016 - 05.2026">
+            <div class="gallery-frame">
+              <img src="assets/images/moment-01.jpg" alt="Dấu son 10 năm bên nhau 05.2016 - 05.2026" loading="lazy" class="focal-upper-third">
+              <span class="gallery-zoom-badge" aria-hidden="true">Phóng to ↗</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="cap-num">01</span>
+              <span class="cap-text">Mốc son 10 năm vẹn tròn (05.2016 – 05.2026)</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-index="1" tabindex="0" role="button" aria-label="Xem ảnh lớn: Gia đình nhỏ trước Tượng đài Buôn Ma Thuột">
+            <div class="gallery-frame">
+              <img src="assets/images/moment-07.jpg" alt="Gia đình nhỏ trước Tượng đài Chiến thắng Buôn Ma Thuột" loading="lazy" class="focal-center">
+              <span class="gallery-zoom-badge" aria-hidden="true">Phóng to ↗</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="cap-num">02</span>
+              <span class="cap-text">Tự hào quê hương tại Tượng đài Buôn Ma Thuột</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-index="2" tabindex="0" role="button" aria-label="Xem ảnh lớn: Nụ cười bình yên bên người bạn đời">
+            <div class="gallery-frame">
+              <img src="assets/images/moment-05.jpg" alt="Anh Tuấn Anh và vợ trong buổi tối ấm áp" loading="lazy" class="focal-upper-third">
+              <span class="gallery-zoom-badge" aria-hidden="true">Phóng to ↗</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="cap-num">03</span>
+              <span class="cap-text">Ánh mắt rạng rỡ &amp; bình yên bên người thương</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-index="3" tabindex="0" role="button" aria-label="Xem ảnh lớn: Tổ ấm Ba Mẹ và HyPy rạng ngời hạnh phúc">
+            <div class="gallery-frame">
+              <img src="assets/images/moment-06.jpg" alt="Tổ ấm 4 thành viên Ba Mẹ và HyPy tràn ngập tiếng cười" loading="lazy" class="focal-upper-third">
+              <span class="gallery-zoom-badge" aria-hidden="true">Phóng to ↗</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="cap-num">04</span>
+              <span class="cap-text">Tổ ấm Ba ❤ Mẹ &amp; HyPy ngập tràn tiếng cười</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-index="4" tabindex="0" role="button" aria-label="Xem ảnh lớn: Cuộc hẹn KFC vui vẻ cùng bạn thân lâu năm">
+            <div class="gallery-frame">
+              <img src="assets/images/moment-03.jpg" alt="Anh Tuấn Anh gặp gỡ người bạn lâu năm tại KFC" loading="lazy" class="focal-upper-third">
+              <span class="gallery-zoom-badge" aria-hidden="true">Phóng to ↗</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="cap-num">05</span>
+              <span class="cap-text">Cuộc hẹn chân thành cùng người bạn tri kỷ</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-index="5" tabindex="0" role="button" aria-label="Xem ảnh lớn: Đêm lung linh dưới tán cây cùng vợ và con gái">
+            <div class="gallery-frame">
+              <img src="assets/images/moment-04.jpg" alt="Khoảnh khắc dạo chơi buổi tối cùng vợ và con gái" loading="lazy" class="focal-upper-third">
+              <span class="gallery-zoom-badge" aria-hidden="true">Phóng to ↗</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="cap-num">06</span>
+              <span class="cap-text">Khoảnh khắc ấm áp dưới ánh đèn phố đêm</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-index="6" tabindex="0" role="button" aria-label="Xem ảnh lớn: Người cha dịu dàng bế con trai bên con gái">
+            <div class="gallery-frame">
+              <img src="assets/images/moment-08.jpg" alt="Anh Tuấn Anh bế con trai cùng con gái dạo phố đêm" loading="lazy" class="focal-upper-third">
+              <span class="gallery-zoom-badge" aria-hidden="true">Phóng to ↗</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="cap-num">07</span>
+              <span class="cap-text">Vòng tay vững chãi của người cha bên hai con</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-index="7" tabindex="0" role="button" aria-label="Xem ảnh lớn: Sáng tạo cùng xu hướng công nghệ 3D AI">
+            <div class="gallery-frame">
+              <img src="assets/images/moment-02.jpg" alt="Góc sáng tạo công nghệ mô hình 3D AI của Anh Tuấn Anh" loading="lazy" class="focal-center">
+              <span class="gallery-zoom-badge" aria-hidden="true">Phóng to ↗</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="cap-num">08</span>
+              <span class="cap-text">Dấu ấn sáng tạo số — bắt nhịp công nghệ mới</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-index="8" tabindex="0" role="button" aria-label="Xem ảnh lớn: Bữa tiệc sum vầy rộn rã niềm vui">
+            <div class="gallery-frame">
+              <img src="assets/images/moment-09.jpg" alt="Bữa tiệc sum vầy ấm cúng bên người thân và bạn bè" loading="lazy" class="focal-center">
+              <span class="gallery-zoom-badge" aria-hidden="true">Phóng to ↗</span>
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="cap-num">09</span>
+              <span class="cap-text">Sum vầy ấm cúng — sẻ chia trọn niềm vui</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         TRANG 5 — LỜI CHÚC TRI ÂN THÂN GỬI ANH TUẤN ANH (Bất đối xứng: Thư Trái 61.8% - Ảnh Phải 38.2%)
+    ==================================================================== -->
+    <section class="loc-page" id="page-5" data-page="5" aria-labelledby="p5-heading">
+      <div class="editorial-container">
+        <div class="grid-12 golden-split-right-media">
+          <!-- Cột Trái (7 cột ~ 61.8%): Bức thư tri ân có vần điệu -->
+          <div class="col-content">
+            <p class="eyebrow">Trang Lộc 05 / 06 · Lời Chúc Tri Ân</p>
+            <h2 id="p5-heading" class="section-title">
+              Gửi Trao Tâm Tình<br>Chúc Anh Sức Khỏe &amp; Thành Công
+            </h2>
+
+            <article class="letter-paper">
+              <span class="corner-mark tl" aria-hidden="true"></span>
+              <span class="corner-mark br" aria-hidden="true"></span>
+
+              <p class="letter-salutation">Thân gửi <strong>Anh Tuấn Anh</strong> quý mến,</p>
+
+              <p class="body-text">
+                Giữa nhịp sống hối hả mỗi ngày, thật trân quý khi được quen biết và chứng kiến nguồn năng lượng
+                tích cực, chân thành và đầy nhiệt huyết mà anh luôn mang theo trên mọi chặng đường.
+                Giai điệu <em>“Thời thanh niên sôi nổi”</em> vang lên hôm nay như một lời chúc mừng cho tinh thần
+                không bao giờ ngơi nghỉ, luôn tiến về phía trước với trái tim ấm nóng và đôi vai vững vàng.
+              </p>
+
+              <div class="poem-box">
+                <p>Chúc anh sức khỏe dẻo dai,</p>
+                <p>Tinh thần rạng rỡ, đường dài hanh thông.</p>
+                <p>Sự nghiệp rực sáng thành công,</p>
+                <p>Sáng tạo thăng hoa, vạn điều như ý.</p>
+                <p>Tổ ấm trọn vẹn bình an,</p>
+                <p><strong>Ba – Mẹ – Hy – Py</strong> ngập tràn tiếng cười!</p>
+              </div>
+
+              <p class="body-text">
+                Mong rằng trên hành trình phía trước, mỗi dự định của anh đều đơm hoa kết trái ngọt lành,
+                mỗi ngày trôi qua đều tràn ngập niềm vui bên gia đình thân yêu và những người bạn tri kỷ.
+              </p>
+
+              <div class="letter-signature">
+                <span class="sig-note">Trân trọng gửi tặng,</span>
+                <span class="sig-name">Ngân Đỗ</span>
+                <span class="sig-phone">0902.65.2225</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Cột Phải (5 cột ~ 38.2%): Khung ảnh tổ ấm rạng rỡ -->
+          <div class="col-media p5-media-col">
+            <figure class="editorial-figure ratio-golden-portrait">
+              <img src="assets/images/moment-06.jpg" alt="Nụ cười hạnh phúc của gia đình Anh Tuấn Anh" class="focal-upper-third">
+              <span class="corner-mark tr" aria-hidden="true"></span>
+              <span class="corner-mark bl" aria-hidden="true"></span>
+              <figcaption class="figure-caption">
+                Niềm hạnh phúc lớn nhất — nụ cười rạng rỡ của cả gia đình bên nhau.
+              </figcaption>
+            </figure>
+
+            <div class="wishes-pills">
+              <span class="wish-pill">✦ Sức Khỏe Dồi Dào</span>
+              <span class="wish-pill">✦ Sự Nghiệp Hanh Thông</span>
+              <span class="wish-pill">✦ Gia Đình Hạnh Phúc</span>
+              <span class="wish-pill">✦ Nhiệt Huyết Bền Lâu</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         TRANG 6 — KẾT NỐI FACEBOOK & LỜI HẸN ĐỒNG HÀNH (Cân bằng đối xứng trang trọng)
+    ==================================================================== -->
+    <section class="loc-page" id="page-6" data-page="6" aria-labelledby="p6-heading">
+      <div class="editorial-container">
+        <div class="p6-symmetry">
+          <p class="eyebrow">Trang Lộc 06 / 06 · Kết Nối &amp; Lời Hẹn Đồng Hành</p>
+          <h2 id="p6-heading" class="display-title p6-title">
+            Giữ Mãi Duyên Lành<br>
+            <span class="title-accent">&amp; Đồng Hành Rực Rỡ</span>
+          </h2>
+
+          <div class="p6-crest-portrait">
+            <img src="assets/images/avatar.jpg" alt="Anh Tuấn Anh - Zet Huynh" class="p6-avatar">
+            <span class="p6-ring" aria-hidden="true"></span>
+          </div>
+
+          <p class="body-text body-center p6-desc">
+            Cảm ơn <strong>Anh Tuấn Anh</strong> đã dành thời gian ghé thăm trọn vẹn 6 Trang Lộc quà tặng này.
+            Chúc anh luôn giữ mãi ngọn lửa thanh xuân sôi nổi, sức khỏe vững bền và thật nhiều dấu ấn thành công mới.
+            Hẹn gặp lại anh trong những câu chuyện thật vui và những chặng đường đồng hành ý nghĩa sắp tới!
+          </p>
+
+          <!-- Nút Kết nối Facebook Chính Chủ nổi bật đặt đúng giao điểm trung tâm -->
+          <div class="p6-primary-cta-wrap">
+            <a href="https://www.facebook.com/zethuynh1987"
+               target="_blank"
+               rel="noopener"
+               class="btn-facebook-hero">
+              <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+              </svg>
+              <span>Kết nối Facebook Chính Chủ</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <!-- Khung Thông Điệp Quà Tặng Trân Trọng (nguyên văn chính xác từng ký tự) -->
+          <div class="gift-dedication-card">
+            <span class="corner-mark tl" aria-hidden="true"></span>
+            <span class="corner-mark tr" aria-hidden="true"></span>
+            <span class="corner-mark bl" aria-hidden="true"></span>
+            <span class="corner-mark br" aria-hidden="true"></span>
+
+            <p class="dedication-eyebrow">Thông Điệp Quà Tặng Trân Trọng</p>
+            <p class="dedication-exact-text">Món quà gửi tặng đến Anh Tuấn Anh - Chúc Anh Tuấn Anh sức khoẻ và thành công _ Ngân Đỗ _ 0902.65.2225</p>
+
+            <div class="contact-quick-actions">
+              <a href="https://zalo.me/0902652225" target="_blank" rel="noopener" class="btn-zalo">
+                <span>Nhắn Zalo Ngân Đỗ</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <button type="button" class="btn-copy-phone copy-phone-trigger" data-phone="0902.65.2225">
+                <span>Sao chép số 0902.65.2225</span>
+              </button>
+              <button type="button" class="btn-replay-gift" data-goto="1">
+                <span>Xem Lại Từ Trang 01</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- THANH CHUYỂN TRANG TRƯỚC / SAU (PHÂN TRANG 6 TRANG LỘC) -->
+  <div class="pager-bar" aria-label="Chuyển đổi trang">
+    <div class="pager-inner">
+      <button id="prevPageBtn" class="pager-btn" type="button" disabled aria-label="Trang trước">
+        <span aria-hidden="true">←</span>
+        <span class="pager-btn-text">Trang Trước</span>
+      </button>
+
+      <div class="pager-status">
+        <span class="pager-loc-badge" id="pagerStatusText">Trang Lộc 01 / 06</span>
+        <span class="pager-hint">Nhấn phím ← → hoặc vuốt ngang</span>
+      </div>
+
+      <button id="nextPageBtn" class="pager-btn pager-btn-primary" type="button" aria-label="Trang tiếp theo">
+        <span class="pager-btn-text">Trang Tiếp</span>
+        <span aria-hidden="true">→</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- CHÂN TRANG TOÀN BỘ WEBSITE (FOOTER) — NGUYÊN VĂN CHÍNH XÁC TỪNG KÝ TỰ -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="footer-inner">
+      <p class="footer-message">Món quà gửi tặng đến Anh Tuấn Anh - Chúc Anh Tuấn Anh sức khoẻ và thành công _ Ngân Đỗ _ 0902.65.2225</p>
+      <div class="footer-actions">
+        <a href="https://zalo.me/0902652225" target="_blank" rel="noopener" class="footer-link-btn footer-zalo">
+          Mở Zalo · 0902.65.2225 ↗
+        </a>
+        <button type="button" class="footer-link-btn copy-phone-trigger" data-phone="0902.65.2225">
+          Sao chép SĐT: 0902.65.2225
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- HỘP XEM ẢNH LỚN (LIGHTBOX) -->
+  <div id="lightboxModal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Xem ảnh kỷ niệm phóng lớn" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-content">
+      <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Đóng hộp ảnh">✕</button>
+      <button id="lightboxPrev" class="lightbox-nav prev" type="button" aria-label="Ảnh trước">‹</button>
+      <figure class="lightbox-figure">
+        <img id="lightboxImg" src="" alt="">
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+      <button id="lightboxNext" class="lightbox-nav next" type="button" aria-label="Ảnh tiếp theo">›</button>
+    </div>
+  </div>
+
+  <!-- THÔNG BÁO NHANH (TOAST) -->
+  <div id="toastNotice" class="toast-notice" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
